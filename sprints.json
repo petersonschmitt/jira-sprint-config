@@ -1,6 +1,6 @@
 {
-  "version": 1796235540827,
-  "lastUpdated": "2026-12-02T18:19:00.827Z",
+  "version": 1796235549500,
+  "lastUpdated": "2026-12-02T18:19:09.500Z",
   "sprints": [
     {
       "id": "237257a6-dcf7-413b-a088-64c8ea8c3b48",
@@ -54,18 +54,6 @@
       "deliveryDate": "2026-12-21",
       "doneColumn": "Expedido",
       "active": true
-    },
-    {
-      "id": "afbf9b22-6170-4bca-ac33-d08a92e3db9c",
-      "name": "04-12-Plastex",
-      "color": "#FF8B00",
-      "issues": [
-        "DTSFASAPP-10144"
-      ],
-      "enabled": true,
-      "createdAt": "2026-11-03",
-      "deliveryDate": "2026-12-04",
-      "doneColumn": "Concluído"
     },
     {
       "id": "a5146f0e-b315-4766-a9ce-47339991582f",
