@@ -1,6 +1,6 @@
 {
-  "version": 1796645536426,
-  "lastUpdated": "2026-12-07T12:12:16.426Z",
+  "version": 1796646516608,
+  "lastUpdated": "2026-12-07T12:28:36.608Z",
   "sprints": [
     {
       "id": "237257a6-dcf7-413b-a088-64c8ea8c3b48",
@@ -109,12 +109,14 @@
       "name": "20-01_Vibra-Fechamento",
       "color": "#0052CC",
       "issues": [
-        "DTSFASAPP-10358"
+        "DTSFASAPP-10358",
+        "DTSFASAPP-10367"
       ],
       "enabled": true,
       "createdAt": "2026-12-07",
       "deliveryDate": "2027-01-20",
-      "doneColumn": "Concluído"
+      "doneColumn": "Concluído",
+      "active": true
     }
   ]
 }
